@@ -11,3 +11,9 @@ web-build/
 
 # macOS
 .DS_Store
+
+# env
+.env
+.env.*
+!.env.example
+AUDIT_LOG.md
